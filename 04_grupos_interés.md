@@ -35,7 +35,7 @@
 
 
 ## 3. Mapa de influéncia y afectación 
-<img width="2688" height="1568" alt="Gemini_Generated_Image_ohcc4sohcc4sohcc (1)" src="https://github.com/user-attachments/assets/e7b8b736-4c17-4715-899c-443e5128cbf7" />
+<img width="1312" height="763" alt="image" src="https://github.com/user-attachments/assets/db522eaf-2208-48b5-a0a2-95d6fd70237a" />
 
 
 
